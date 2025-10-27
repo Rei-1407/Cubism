@@ -1,5 +1,10 @@
 # Visual Studio 2015 user specific files
 .vs/
+# === UE: code-only repo (ignore all assets) ===
+Content/**
+Plugins/**/Content/**
+*.uasset
+*.umap
 
 # Compiled Object files
 *.slo
